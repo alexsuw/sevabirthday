@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>СЕВА ДР</title>
+    <meta name="description" content="Мини-сайт-поздравление для Севы: яркие слайды, интерактивный персонаж, музыка и пиньята в финале." />
+    <meta property="og:title" content="СЕВА ДР" />
+    <meta property="og:description" content="Яркий birthday-сайт для Севы со слайдами, анимациями, музыкой и пиньятой." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/social-preview.svg" />
+    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="СЕВА ДР" />
+    <meta name="twitter:description" content="Яркий birthday-сайт для Севы со слайдами, анимациями, музыкой и пиньятой." />
+    <meta name="twitter:image" content="/social-preview.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@700;800&family=Unbounded:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="masthead">
+        <p class="masthead__logo">СЕВА ДР</p>
+      </header>
+
+      <main class="stage">
+        <div class="frame">
+          <div class="frame__top">
+            <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true">
+              sound on
+            </button>
+            <div class="hint">swipe right</div>
+          </div>
+
+          <div class="deck" id="deck">
+            <section class="panel is-active" data-index="0">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">Birthday mode</p>
+                  <h1>С днём рождения, Сева</h1>
+                  <p class="lead">
+                    Сегодня весь интерфейс работает на тебя. Красиво, чисто и с
+                    приколом.
+                  </p>
+                </div>
+                <div class="scene scene--hero">
+                  <div class="burst-field burst-field--hero"></div>
+                  <div class="spotlight"></div>
+                  <div class="hero-waves"></div>
+                  <div class="seva seva--hero" data-pose="smile"></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" data-index="1">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">01 / money</p>
+                  <h2>Много денег</h2>
+                  <p class="lead">
+                    Чтобы кэш падал без лагов, а твой личный баланс всегда был в
+                    красивом апдейте.
+                  </p>
+                </div>
+                <div class="scene scene--money">
+                  <div class="money-rain"></div>
+                  <div class="money-rings"></div>
+                  <div class="cash-glow"></div>
+                  <div class="seva seva--money" data-pose="party"></div>
+                  <div class="pill">income ↑</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" data-index="2">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">02 / health</p>
+                  <h2>Много здоровья</h2>
+                  <p class="lead">
+                    Энергии, крепкого сна и такого состояния, когда в тебе
+                    реально чувствуется power save off.
+                  </p>
+                </div>
+                <div class="scene scene--health">
+                  <div class="health-wave"></div>
+                  <div class="health-wave health-wave--second"></div>
+                  <div class="spark-ring"></div>
+                  <div class="health-dots"></div>
+                  <div class="seva seva--health" data-pose="calm"></div>
+                  <div class="pill">hp maxed</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" data-index="3">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">03 / yandex</p>
+                  <h2>Работы в Яндексе</h2>
+                  <p class="lead">
+                    Чтобы нужный оффер прилетел ровно в тайминг и дальше только
+                    сильные задачи и рост.
+                  </p>
+                </div>
+                <div class="scene scene--career">
+                  <div class="scan"></div>
+                  <div class="scan scan--second"></div>
+                  <div class="offer">
+                    <span class="offer__mark">Я</span>
+                    <span class="offer__text">Offer unlocked</span>
+                  </div>
+                  <div class="seva seva--career" data-pose="point"></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" data-index="4">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">04 / comfort</p>
+                  <h2>Оставайся комфортным</h2>
+                  <p class="lead">
+                    С тобой всегда спокойно, смешно и легко. Это редкая штука,
+                    и она у тебя уже очень сильная.
+                  </p>
+                </div>
+                <div class="scene scene--comfort">
+                  <div class="soft-puff soft-puff--a"></div>
+                  <div class="soft-puff soft-puff--b"></div>
+                  <div class="soft-puff soft-puff--c"></div>
+                  <div class="heartline"></div>
+                  <div class="seva seva--comfort" data-pose="open"></div>
+                  <div class="pill">comfort aura</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" data-index="5">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">05 / legend</p>
+                  <h2>И просто будь классным</h2>
+                  <p class="lead">
+                    Стильным, смешным, лёгким и живым. По этой версии багов не
+                    найдено.
+                  </p>
+                </div>
+                <div class="scene scene--cool">
+                  <div class="rayburst"></div>
+                  <div class="mini-confetti"></div>
+                  <div class="cool-orbit"></div>
+                  <div class="seva seva--cool" data-pose="cool"></div>
+                  <div class="pill">legendary</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" data-index="6">
+              <div class="card">
+                <div class="copy">
+                  <p class="eyebrow">06 / finale</p>
+                  <h2>Разнеси пиньяту</h2>
+                  <p class="lead">
+                    И пусть оттуда вылетит всё лучшее: деньги, счастье, любовь,
+                    кайф и праздничный хаос.
+                  </p>
+                  <button class="cta" id="pinataButton" type="button">
+                    Ударить
+                  </button>
+                </div>
+                <div class="scene scene--final" id="finalScene">
+                  <div class="shockwave"></div>
+                  <div class="flash"></div>
+                  <div class="debris"></div>
+                  <div class="seva seva--final" data-pose="hit"></div>
+                  <div class="pinata" id="pinata">
+                    <div class="pinata__rope"></div>
+                    <div class="pinata__body"></div>
+                  </div>
+                  <div class="explosion" id="explosion"></div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <div class="controls">
+            <button class="nav nav--prev" id="prevButton" type="button" aria-label="Назад">
+              <span></span>
+            </button>
+            <div class="progress progress--bottom" aria-hidden="true">
+              <div class="progress__track">
+                <div class="progress__fill"></div>
+              </div>
+            </div>
+            <button class="nav nav--next" id="nextButton" type="button" aria-label="Вперёд">
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
